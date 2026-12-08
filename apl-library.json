@@ -1,0 +1,20 @@
+{
+  "name": "synology_mcp",
+  "package": "synology-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة synology_mcp — مكتبة synology_mcp للغة APL للغة APL",
+  "description": "مكتبة synology_mcp للغة APL. كلمات عربية للغة APL تلف حزمة synology_mcp.",
+  "entry": "synology_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "synology-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "synology_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-synology_mcp"
+}
